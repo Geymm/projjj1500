@@ -1,6 +1,14 @@
-text = {
-    'Librarian': "Welcome to the library! How can I assist you today?",
-    'Librarian': You are the new assigned librarian, tasked with serving the strange visitors who arrive after dark. ,
-    'Librarian': Your responsibility is to obtain and give the appropriate books to each customer before they lose their patience. ,
-}
+# Horror Library Simulation - Dialogue System
+
+dialogue = [
+    "Welcome to the library! How can I assist you today?",
+    "You are the newly assigned librarian, tasked with serving the strange visitors who arrive after dark.",
+    "Your responsibility is to obtain and give the appropriate books to each customer before they lose their patience.",
+    "Choose the correct book to earn points.",
+    "Give the wrong book and something terrifying may appear..."
+]
+
+for line in dialogue:
+    print("Librarian:", line)
+    input("Press Enter to continue...")
 
