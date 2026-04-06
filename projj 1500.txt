@@ -1,0 +1,6 @@
+text = {
+    'Librarian': "Welcome to the library! How can I assist you today?",
+    'Librarian': You are the new assigned librarian, tasked with serving the strange visitors who arrive after dark. ,
+    'Librarian': Your responsibility is to obtain and give the appropriate books to each customer before they lose their patience. ,
+}
+
